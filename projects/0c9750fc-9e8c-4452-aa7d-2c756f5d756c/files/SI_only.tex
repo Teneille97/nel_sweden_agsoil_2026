@@ -1,3 +1,4 @@
+
 \documentclass[bg, manuscript]{copernicus}
 
 \usepackage{booktabs}
@@ -6,55 +7,51 @@
 
 \begin{document}
 
-\appendix
-\section{Radiocarbon and thermal fractionation reveal decoupled nitrogen and carbon persistence in soil organic matter: A modeling study of a long-term agricultural trial in Sweden}    
-  
-Teneille Nel$^1$, Carlos Sierra$^{2,3}$ and Marie Spohn$^3$
+\section*{Supplementary Information}
 
-$^1$Department of Bioscience Engineering, University of Antwerp, Antwerp, 2020 Belgium
-  
-$^2$Department of Biogeochemical Processes, Max Planck Institute for Biogeochemistry, Jena, 07745 Germany
-  
-$^3$Department of Soil and Environment, Swedish University of Agricultural Sciences (SLU), 75007 Uppsala, Sweden
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
 
 \clearpage
-%%fig A1
+
+%% Figure S1
 \begin{figure}[t]
+\centering
 \includegraphics[width=11cm]{images/pairs_plot.png}
 \caption{Pairwise parameter (p) relationships from the MCMC posterior distribution, where p1--p6 represent $k_f$, $k_i$, $k_s$ (fast, intermediate and slow pool decomposition rates), $a21$ (coefficient indicating proportion of C transfer from fast to slow pool), $\text{F0}_{ib}$ (a value that is subtracted from initial bulk radiocarbon measurement to find the initial intermediate radiocarbon value), $a32$ (transfer coefficient from intermediate to slow pool), $a41$ and $a42$ (transfer from fast and intermediate pools to the "loss" pool). Pair plots show joint posterior distributions for all sampled parameters, highlighting correlations, parameter trade-offs, and potential identifiability issues. Diagonal panels display marginal posterior density distributions of model parameters based on the MCMC output. Narrow, unimodal distributions indicate strong parameter constraint by the data, while broader or multimodal distributions suggest greater uncertainty or potential equifinality. These distributions summarise parameter uncertainty independent of pairwise interactions. Off-diagonal panels show bivariate relationships between parameter pairs, where strong correlations indicate compensatory parameter effects within the model structure.}
-\label{figure:A1}
+\label{fig:S1}
 \end{figure}
+
 \clearpage
 
-%%fig A2
+%% Figure S2
 \begin{figure}[t]
+\centering
 \includegraphics[width=11cm]{images/convergence_plot.png}
-\caption{MCMC convergence diagnostics (trace plots). Trace plots show the evolution of sampled parameter (p) values across iterations
-for each MCMC chain, where p1-p6 represent $k_f$, $k_i$, $k_s$ (fast, intermediate and slow pool decomposition rates), $a21$ (coefficient indicating proportion of C transfer from fast to slow pool), $\text{F0}_{ib}$ (a value that is subtracted from initial bulk radiocarbon measurement to find the initial intermediate radiocarbon value), $a32$ (transfer coefficient from intermediate to slow pool), $a41$ and $a42$ (transfer from fast and intermediate pools to the "loss" pool). Stable, well-mixed chains with no visible trends or drifts indicate convergence to the stationary posterior distribution.
-Overlapping trajectories between chains suggest good mixing and reliable exploration of the parameter space.}
-\label{figure:A2}
+\caption{MCMC convergence diagnostics (trace plots). Trace plots show the evolution of sampled parameter (p) values across iterations for each MCMC chain, where p1-p6 represent $k_f$, $k_i$, $k_s$ (fast, intermediate and slow pool decomposition rates), $a21$ (coefficient indicating proportion of C transfer from fast to slow pool), $\text{F0}_{ib}$ (a value that is subtracted from initial bulk radiocarbon measurement to find the initial intermediate radiocarbon value), $a32$ (transfer coefficient from intermediate to slow pool), $a41$ and $a42$ (transfer from fast and intermediate pools to the "loss" pool). Stable, well-mixed chains with no visible trends or drifts indicate convergence to the stationary posterior distribution. Overlapping trajectories between chains suggest good mixing and reliable exploration of the parameter space.}
+\label{fig:S2}
 \end{figure}
+
 \clearpage
 
-%%fig A3
+%% Figure S3
 \begin{figure}[t]
+\centering
 \includegraphics[width=12cm]{images/plot_log_age_tt.png}
-\caption{Soil system and organic matter pool age distribution and soil transit time distribution with posterior mean density as a central
-estimate and shaded regions representing the 95\% confidence interval across parameter uncertainty. Vertical lines indicate the densityweighted mean (blue dashed) and median (red dotted) ages.}
-\label{figure:A3}
+\caption{Soil system and organic matter pool age distribution and soil transit time distribution with posterior mean density as a central estimate and shaded regions representing the 95\% confidence interval across parameter uncertainty. Vertical lines indicate the density-weighted mean (blue dashed) and median (red dotted) ages.}
+\label{fig:S3}
 \end{figure}
+
 \clearpage
-  
-%%fig A4
+
+%% Figure S4
 \begin{figure}[t]
+\centering
 \includegraphics[width=12cm]{images/flux_plot.png}
 \caption{Modeled steady-state SOM carbon flux partitioning among respiratory losses, stabilization pathways, and external export.}
-\label{figure:A4}
+\label{fig:S4}
 \end{figure}
 
 \clearpage
-
-\noappendix   
-
 
 \end{document}

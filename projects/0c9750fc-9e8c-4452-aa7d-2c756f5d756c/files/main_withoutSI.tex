@@ -10,18 +10,16 @@
 
 % \Author[affil]{given_name}{surname}
 
-\author[1]{Teneille Nel}
-\author[2,3]{Carlos Sierra}
-\author[3]{Marie Spohn}
-
+\Author[1][teneille.nel@uantwerpen.be]{Teneille}{Nel}
+\Author[2,3]{Carlos}{Sierra}
+\Author[3]{Marie}{Spohn}
+  
 \affil[1]{Department of Bioscience Engineering, University of Antwerp, Antwerp, 2020 Belgium}
 \affil[2]{Department of Biogeochemical Processes, Max Planck Institute for Biogeochemistry, Jena, 07745 Germany}
 \affil[3]{Department of Soil and Environment, Swedish University of Agricultural Sciences (SLU), 75007 Uppsala, Sweden}
-
 \correspondence{Teneille Nel (teneille.nel@uantwerpen.be)}
 \runningtitle{Decoupled N and C persistence in agricultural soil}
 \runningauthor{T. Nel et al.}
-
 
 \received{}
 \pubdiscuss{} %% only important for two-stage journals
@@ -35,7 +33,6 @@
 \firstpage{1}
 
 \maketitle
-
 
 
 \begin{abstract}
@@ -151,14 +148,14 @@ We found that multi-pool SOM models could not simultaneously reproduce observed 
 The turnover rate of the intermediate pool ($0.00687\,\text{y}^{-1}$) was more similar to that of the slow-cycling pool ($0.008\,\text{y}^{-1}$) than the fast-cycling pool ($0.05\,\text{y}^{-1}$) (Table \ref{table:pars}). Transfer fractions from the fast to the intermediate and from the intermediate to the slow pool, were similar ($0.128$). However, since the effective stabilization rate is the decomposition rate multiplied by the transfer coefficient, the effective flux equates to less than 1\% of the intermediate pool per year.
 
 \subsubsection{Model diagnostics}
-Trace plots showed a positive correlation between $k_i$ (intermediate pool decomposition rate) and $\alpha_{21}$ (transfer from fast to intermediate pool), ($p = 0.88$) and a negative correlation between $k_s$ (slow pool decomposition rate) and $\alpha_{21}$ ($p = -0.51$) (Fig. A1). Convergence plots confirmed equifinality of most parameters, but less so for $k_i$, $k_s$ and $\alpha_{21}$ (Fig. A2).
+Trace plots showed a positive correlation between $k_i$ (intermediate pool decomposition rate) and $\alpha_{21}$ (transfer from fast to intermediate pool), ($p = 0.88$) and a negative correlation between $k_s$ (slow pool decomposition rate) and $\alpha_{21}$ ($p = -0.51$) (Fig. S1). Convergence plots confirmed equifinality of most parameters, but less so for $k_i$, $k_s$ and $\alpha_{21}$ (Fig. S2).
 
-Although the posterior distributions for the intermediate-pool radiocarbon adjustment parameter and $\alpha_{42}$ (transfer from intermediate to loss pool) are broad (Fig. A1), their plausible ranges remain relatively narrow, suggesting that both parameters are well constrained. In contrast, the multimodal distribution of $k_i$ indicates some structural non-identifiability.
+Although the posterior distributions for the intermediate-pool radiocarbon adjustment parameter and $\alpha_{42}$ (transfer from intermediate to loss pool) are broad (Fig. S1), their plausible ranges remain relatively narrow, suggesting that both parameters are well constrained. In contrast, the multimodal distribution of $k_i$ indicates some structural non-identifiability.
 
 Confidence intervals (CIs) of predicted SOC stocks and $\Delta^{14}\text{C}$ values were much smaller than the standard deviation of observed measurements (Table \ref{table:preds} and Fig. \ref{figure:fig3}), supporting the value of models that incorporate data from different sites to reveal overall trends.
 
 \subsubsection{Soil organic matter age and transit time}
-Slow SOM pools exhibited broad skewed age distributions extending across centennial timescales (Fig. A3). Narrow uncertainty envelopes for fast pool ages and system transit time reflect strong constraint of rapid cycling processes by the observational data, whereas broader distributions for intermediate and slow pools indicate greater uncertainty in longer-term carbon persistence (Fig. A3).
+Slow SOM pools exhibited broad skewed age distributions extending across centennial timescales (Fig. S3). Narrow uncertainty envelopes for fast pool ages and system transit time reflect strong constraint of rapid cycling processes by the observational data, whereas broader distributions for intermediate and slow pools indicate greater uncertainty in longer-term carbon persistence (Fig. S3).
 
 The fast-cycling pool had a mean age of 19 years. The cycling rate of the intermediate pool was closer to that of the slow pool than the fast pool. The mean system C age (79 years) was skewed right relative to the median system age (35 years). Mean system ages of the fast and intermediate pools were also skewed right relative to their corresponding median ages, while the mean and median ages of the slow-cycling pool were relatively similar.
 
@@ -166,7 +163,7 @@ The fast-cycling pool had a mean age of 19 years. The cycling rate of the interm
 C:N ratios decreased systematically across the age continuum, declining rapidly at younger SOM ages and approaching lower values at centennial timescales (Fig. \ref{figure:fig4}; linear regression of C against $\log_{10}$-transformed age: $\beta = -6.42$, $R^2 = 0.82$). C:N ratios differed significantly among operational SOM pools (Friedman test, $\chi^2_{(2)} = 6$, $p = 0.04979$). Fast-cycling pools had substantially higher C:N ratios (mean 22) than intermediate (6.7) and slow pools (4.6). Within each operational pool, C and N therefore had identical age distributions because N age distributions were reconstructed from the corresponding C age distributions using the observed pool-specific C:N ratios. However, because the older intermediate and slow pools had lower C:N ratios, they contained proportionally more N relative to C. Consequently, the system-level N age distribution was shifted towards older ages relative to the C distribution, resulting in different system-level mean and median ages for N and C (Fig. \ref{figure:fig5}). Thus, although C and N shared the same age distribution within individual pools, their age distributions differed when the pools were combined at the whole-system level (Fig. \ref{figure:fig5}).
 
 \subsubsection{Carbon pool fluxes}
-Fast-cycling SOM dynamics dominated the total SOM flux (Fig \ref{figure:fig6}), with $72.8\,\text{g C m}^{-2}\,\text{y}^{-1}$ respired as $\text{CO}_2$ (Fig. A4). The majority of decomposed carbon was returned to the atmosphere through respiration from all SOM pools, with median respiratory fractions of decomposition of 83\% and 91\% for the fast and intermediate pools, respectively (Table \ref{table:fluxes}). A relatively large proportion (16.7\%) of decomposed fast-pool C was partitioned into intermediate SOM, while only a small proportion (8.0\%) of intermediate C was partitioned into the slow pool. Additional export represented an almost negligible fraction ($< 0.5\%$) of decomposition flux.
+Fast-cycling SOM dynamics dominated the total SOM flux (Fig \ref{figure:fig6}), with $72.8\,\text{g C m}^{-2}\,\text{y}^{-1}$ respired as $\text{CO}_2$ (Fig. S4). The majority of decomposed carbon was returned to the atmosphere through respiration from all SOM pools, with median respiratory fractions of decomposition of 83\% and 91\% for the fast and intermediate pools, respectively (Table \ref{table:fluxes}). A relatively large proportion (16.7\%) of decomposed fast-pool C was partitioned into intermediate SOM, while only a small proportion (8.0\%) of intermediate C was partitioned into the slow pool. Additional export represented an almost negligible fraction ($< 0.5\%$) of decomposition flux.
 
 \section{Discussion}
 
